@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Список для чтения</h1>
+
+    <form id="add-form" class="add-form" autocomplete="off">
+      <input
+        id="title-input"
+        type="text"
+        placeholder="Название книги или статьи"
+        maxlength="200"
+      />
+      <button type="submit">Добавить</button>
+    </form>
+
+    <nav class="filters" id="filters">
+      <button data-filter="all"     class="filter">Все</button>
+      <button data-filter="unread"  class="filter">К прочтению</button>
+      <button data-filter="read"    class="filter">Прочитано</button>
+    </nav>
+
+    <p id="empty-message" class="empty-message" hidden>
+      В этом разделе пока нет записей.
+    </p>
+
+    <ul id="list" class="list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
